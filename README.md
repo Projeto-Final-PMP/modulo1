@@ -117,7 +117,7 @@ Pessoa deletada com sucesso
 
 1. Clone o repositório:
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/Projeto-Final-PMP/modulo1
 cd modulo1
 ```
 
